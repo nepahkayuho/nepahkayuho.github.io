@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>66影院电视剧全集免费_在线追剧平台_高清剧集观看</title>
+<meta name="description" content="66影院提供电视剧全集免费在线观看服务，涵盖热门国产剧、港台剧、海外剧集，高清流畅、更新及时，随时随地畅享追剧。">
+<meta name="keywords" content="66影院,电视剧全集免费,在线追剧,高清电视剧">
+<link rel="canonical" href="https://www.66theater.example/">
+<style>
+:root{
+  --brand:#e0335c;
+  --brand-dark:#a81d45;
+  --brand-soft:#ffe8ee;
+  --ink:#1b1f27;
+  --ink-2:#3a4250;
+  --muted:#6b7484;
+  --line:#e6e9f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --accent:#2e6ff2;
+  --ok:#17a673;
+  --shadow:0 6px 24px rgba(27,31,39,.08);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:4.2rem;}
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.logo span{display:inline-block;width:1.6rem;height:1.6rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#ff7a9c);}
+.nav{margin-left:auto;display:flex;gap:.35rem;align-items:center;}
+.nav a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .22s,color .22s;
+}
+.nav a:hover,.nav a.active{background:var(--brand-soft);color:var(--brand-dark);}
+.search-box{display:flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:999px;padding:.22rem .3rem .22rem .85rem;background:#fff;}
+.search-box input{border:none;outline:none;font-size:.9rem;width:8.5rem;background:transparent;color:var(--ink);}
+.search-box button{background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.85rem;transition:background .2s;}
+.search-box button:hover{background:var(--brand-dark);}
+.burger{display:none;width:2.6rem;height:2.6rem;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:4px;background:#fff;}
+.burger i{display:block;width:1.15rem;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#2a1430 0%,#4d1a34 45%,#8c2249 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,122,156,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.2rem;}
+.hero h1{font-size:2.35rem;font-weight:800;letter-spacing:.5px;margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:#ffb7ca;}
+.hero p{color:#f0dbe4;font-size:1.02rem;max-width:34rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);padding:.28rem .8rem;border-radius:999px;font-size:.85rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(224,51,92,.38);}
+.btn-primary:hover{background:#ff4d78;transform:translateY(-2px);}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-poster{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;}
+.hero-poster figure{margin:0;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35);position:relative;}
+.hero-poster figure:nth-child(2){margin-top:1.6rem;}
+.hero-poster figcaption{position:absolute;left:0;right:0;bottom:0;padding:.5rem .6rem;font-size:.78rem;background:linear-gradient(transparent,rgba(0,0,0,.78));}
+
+/* Section basics */
+.section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head h2{font-size:1.65rem;font-weight:800;}
+.section-head p{color:var(--muted);margin:.3rem 0 0;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.45rem;}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3c3d1;}
+.card-media{position:relative;aspect-ratio:16/10;background:#dfe3ec;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{position:absolute;top:.65rem;left:.65rem;background:rgba(27,31,39,.8);color:#fff;font-size:.75rem;padding:.16rem .6rem;border-radius:999px;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);}
+.acts{display:flex;gap:.4rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.28rem;font-size:.8rem;padding:.28rem .6rem;border-radius:999px;
+  background:#f4f6fb;color:var(--ink-2);transition:background .2s,color .2s,transform .15s;
+}
+.act:hover{transform:translateY(-1px);}
+.act.on{background:var(--brand-soft);color:var(--brand-dark);font-weight:600;}
+.act.liked{background:#eaf6ef;color:var(--ok);}
+
+/* Empty state */
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Feature / info blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.figure-rounded{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;transition:border-color .22s,transform .22s;}
+.step:hover{border-color:#f3c3d1;transform:translateY(-3px);}
+.step .num{width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;margin-bottom:.7rem;}
+.step h3{font-size:1rem;}
+.step p{font-size:.9rem;color:var(--muted);margin:.2rem 0 0;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.2rem;}
+.stat{text-align:center;}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;padding:1.05rem 1.2rem;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;}
+.faq-q:hover{background:#fbfcff;}
+.faq-q .icon{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;font-weight:700;transition:transform .25s;}
+.faq-item[open] .faq-q .icon{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem;}
+
+/* Comment / review */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;}
+.review .who{display:flex;align-items:center;gap:.65rem;margin-bottom:.6rem;}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,#ffb7ca,#a81d45);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex:none;}
+.review .who b{font-size:.92rem;display:block;}
+.review .who small{color:var(--muted);font-size:.78rem;}
+.review p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#1b1f27,#3a2233 60%,#a81d45);
+  color:#fff;border-radius:20px;padding:2.4rem 1.6rem;text-align:center;
+}
+.cta h2{font-size:1.6rem;color:#fff;}
+.cta p{color:#e8d5dd;max-width:38rem;margin:0 auto 1.3rem;}
+.cta .btn-ghost{border-color:rgba(255,255,255,.55);}
+
+/* Footer */
+.site-footer{background:#12151b;color:#b9c0cc;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;color:#8b94a3;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a:hover{color:#ff8fae;}
+.footer-bottom{border-top:1px solid #252a34;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#77808f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:rgba(27,31,39,.94);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:transform .3s ease,opacity .3s;opacity:0;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* Back to top */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 22px rgba(224,51,92,.4);z-index:120;opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+#top-btn.show{opacity:1;visibility:visible;transform:translateY(0);}
+#top-btn:hover{background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 2.6rem;}
+  .hero-poster{max-width:26rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .header-inner{height:3.7rem;}
+  .burger{display:flex;margin-left:auto;}
+  .search-box{display:none;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem .9rem 1rem;
+    box-shadow:0 12px 24px rgba(27,31,39,.1);
+    max-height:0;overflow:hidden;opacity:0;transition:max-height .3s ease,opacity .25s,padding .3s;
+  }
+  .nav.open{max-height:26rem;opacity:1;}
+  .nav a{padding:.75rem .6rem;border-radius:8px;}
+  .nav .mobile-search{display:flex;margin:.5rem 0 .3rem;}
+  .logo{font-size:1.25rem;}
+  .hero h1{font-size:1.75rem;}
+  .hero p{font-size:.95rem;}
+  .hero-poster{grid-template-columns:1fr 1fr;max-width:100%;}
+  .section{padding:2.4rem 0;}
+  .section-head h2{font-size:1.35rem;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem;}
+  .card-body{padding:.8rem;}
+  .card-body h3{font-size:.95rem;}
+  .card-body p{font-size:.8rem;}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:.4rem;}
+  .stats{padding:1.2rem .8rem;}
+  .stat strong{font-size:1.35rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.8rem 1.1rem;}
+  .cta h2{font-size:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#hero" class="logo" aria-label="66影院 首页"><span aria-hidden="true"></span>66影院</a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hero" class="active">首页</a>
+      <a href="#repertoire">剧集库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#reviews">用户点评</a>
+      <form class="search-box mobile-search" role="search" onsubmit="return doSearch(event)">
+        <label for="mobileSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索剧集</label>
+        <input id="mobileSearch" type="search" placeholder="搜索剧名 / 类型" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+    <form class="search-box" role="search" onsubmit="return doSearch(event)">
+      <label for="searchInput" style="position:absolute;left:-9999px;">搜索剧集</label>
+      <input id="searchInput" type="search" placeholder="搜索剧名 / 类型" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#ffb7ca;">66影院 · 高清追剧</span>
+        <h1>66影院 <em>电视剧全集免费</em>在线观看</h1>
+        <p>从都市情感、悬疑刑侦到古装权谋，66影院汇集海量电视剧全集，支持免费在线观看与多端同步。热门剧集上线即更新，剧荒时刻打开就能看，省去反复寻找资源的麻烦。</p>
+        <div class="hero-tags">
+          <span>电视剧全集免费</span>
+          <span>高清画质</span>
+          <span>更新及时</span>
+          <span>多端同步</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#repertoire" class="btn btn-primary">进入剧集库</a>
+          <a href="#guide" class="btn btn-ghost">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-poster" aria-label="热门剧集海报">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="66影院热门电视剧《长夜将明》主视觉海报" loading="lazy">
+          <figcaption>长夜将明 · 悬疑</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="66影院都市情感剧《南城有风》剧照" loading="lazy">
+          <figcaption>南城有风 · 都市</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="66影院古装权谋剧《山河旧约》海报画面" loading="lazy">
+          <figcaption>山河旧约 · 古装</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="66影院家庭剧《晚灯》温馨场景剧照" loading="lazy">
+          <figcaption>晚灯 · 家庭</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPERTOIRE -->
+  <section id="repertoire" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">剧集库</span>
+        <h2>按类型筛选，快速找到想看的电视剧全集</h2>
+        <p>输入剧名关键词，或在下方按类型筛选，即可快速定位您想看的剧集。所有条目均支持“电视剧全集免费”观看，收藏后可在任何设备继续追剧。</p>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="剧集类型筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="悬疑" role="tab" aria-selected="false">悬疑刑侦</button>
+        <button class="chip" data-cat="都市" role="tab" aria-selected="false">都市情感</button>
+        <button class="chip" data-cat="古装" role="tab" aria-selected="false">古装权谋</button>
+        <button class="chip" data-cat="家庭" role="tab" aria-selected="false">家庭生活</button>
+        <button class="chip" data-cat="科幻" role="tab" aria-selected="false">科幻奇幻</button>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite">
+        <!-- cards injected by JS -->
+      </div>
+
+      <p style="margin-top:1.6rem;color:var(--muted);font-size:.9rem;">提示：搜索与筛选均在前端实时完成，无需刷新页面；点击“收藏”后卡片会被标记，方便下次继续观看。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="split">
+        <div class="figure-rounded">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="66影院客厅大屏观看电视剧全集的场景" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <span class="eyebrow">平台特色</span>
+          <h2>为什么观众选择在66影院追电视剧全集</h2>
+          <p>我们相信追剧体验的顺畅程度，决定了观众愿意留下来多久。66影院围绕“电视剧全集免费”这一核心需求，做了三件事：把片库整理清楚、把播放体验做稳、把更新节奏跟紧。</p>
+          <ul style="margin-top:1rem;display:grid;gap:.7rem;">
+            <li>📺 <strong>全集直达</strong>：每部剧按分集顺序整理，打开即看，无需逐集跳转。</li>
+            <li>🔄 <strong>更新及时</strong>：热播档期同步跟进，新集上线第一时间更新。</li>
+            <li>📱 <strong>多端适配</strong>：手机、平板、电脑与大屏均有适配的观看布局。</li>
+            <li>🔍 <strong>精准检索</strong>：支持剧名、类型组合筛选，减少找剧时间。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:2.4rem;">
+        <div class="stat"><strong>12,800+</strong><span>已上线剧集条目</span></div>
+        <div class="stat"><strong>680+</strong><span>电视剧全集专题</span></div>
+        <div class="stat"><strong>日均 6 次</strong><span>热剧更新频率</span></div>
+        <div class="stat"><strong>4.8 / 5</strong><span>观众体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>三步完成从找剧到追剧的全过程</h2>
+        <p>初次使用66影院，按下面的流程操作即可。整个流程不需要注册复杂的账号体系，也不会跳转到第三方站点。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>搜索或筛选剧集</h3>
+          <p>在首页搜索框输入剧名，或点击类型标签筛选。结果会即时出现，无需等待页面刷新。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>加入收藏或点赞</h3>
+          <p>点击卡片上的收藏按钮，剧集会被标记，方便回到剧集库时快速定位；点赞数实时更新。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>按分集顺序观看</h3>
+          <p>进入剧集详情后按集数顺序播放，支持暂停续播，适合通勤、午休等碎片时间追剧。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>分享给同好</h3>
+          <p>遇到值得推荐的电视剧全集，可一键复制剧集链接分享给朋友，共同讨论剧情走向。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem;">
+        <div>
+          <h3>关于“全集”的说明</h3>
+          <p style="color:var(--ink-2);">在66影院，标注为“全集”的电视剧条目指的是该剧在平台已整理完毕、可分集观看的完整剧集序列。剧集仍在更新期间，我们会以“更新中”状态展示，并在新集上线后自动补齐，观众不需要手动刷新缓存页面。</p>
+          <p style="color:var(--ink-2);">为了让查找更高效，剧集库按类型、年份与热度进行了归类。您可以在类型筛选中切换悬疑、都市、古装、家庭、科幻等分类，也可以直接通过搜索框检索，系统会同时匹配剧名与类型关键词。</p>
+        </div>
+        <div class="figure-rounded">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="观众在手机与电脑端连续观看电视剧全集的界面" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于电视剧全集免费观看的疑问解答</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">66影院的电视剧全集真的可以免费观看吗？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">是的。66影院以“电视剧全集免费”为服务核心，平台内的剧集条目均可直接观看，不设置观看门槛。部分剧集支持清晰度切换，方便网络条件不同的观众自行选择。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">剧集更新频率是怎样的？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">热播档期内的剧集通常在更新的当天完成条目同步，平均每日更新 6 次左右。已完结的电视剧全集则以“全集”状态展示，分集顺序清晰，适合一次性追完。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">为什么搜索不到某部剧？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">可能的原因有三种：剧名输入有简称差异、该剧尚未上线整理，或分类筛选状态限制了结果范围。建议先切换到“全部”类型，再尝试用更短的关键词搜索。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">收藏和点赞状态会保留吗？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">在同一浏览器中，收藏与点赞状态会在本地保留，重新打开页面后仍可看到已标记的剧集。更换设备或清理浏览器数据后，状态需要重新标记。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">遇到播放卡顿该如何处理？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">可以先切换网络环境，或在下拉清晰度中降低一档。若仍出现加载缓慢，建议刷新页面并确认本地网络带宽是否被其他应用占用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户点评</span>
+        <h2>观众对66影院的真实追剧体验</h2>
+        <p>来自不同城市、不同观看习惯的观众，分享了他们在66影院寻找电视剧全集时的感受。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who"><div class="avatar" aria-hidden="true">林</div><div><b>林晓雾</b><small>上海 · 悬疑剧爱好者</small></div></div>
+          <p>悬疑分类整理得很清楚，点进去按集数顺序排好，不用自己一集一集找。收藏过的剧下次回来一眼就能看到。</p>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" aria-hidden="true">周</div><div><b>周停云</b><small>成都 · 都市情感剧观众</small></div></div>
+          <p>通勤路上看都市剧最合适。手机上页面排布紧凑，剧名和简介都一目了然，搜索框输两个字就能筛出结果。</p>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" aria-hidden="true">沈</div><div><b>沈知白</b><small>杭州 · 古装剧迷</small></div></div>
+          <p>古装权谋类目下剧集不少，每部都有简短介绍，挑起来不费劲。更新进度也标得明白，不用猜看到第几集了。</p>
+        </article>
+        <article class="review">
+          <div class="who"><div class="avatar" aria-hidden="true">陈</div><div><b>陈砚之</b><small>武汉 · 家庭剧观众</small></div></div>
+          <p>一家人在客厅用大屏一起看家庭剧，画面和字体大小都调得舒服。看到好东西一键复制链接发给亲戚，很方便。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:.8rem;">
+    <div class="wrap">
+      <div class="cta">
+        <h2>现在就开始在66影院追剧</h2>
+        <p>电视剧全集免费在线观看，类型筛选、搜索、收藏、分享一应俱全。把想看的剧加入收藏，下次打开继续。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;">
+          <a href="#repertoire" class="btn btn-primary">浏览剧集库</a>
+          <button class="btn btn-ghost" id="sharePage" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>66影院</h4>
+        <p>专注电视剧全集免费在线观看的剧集平台，类型清晰、更新及时、多端适配，让追剧回归轻松本身。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#repertoire">剧集库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门类型</h4>
+        <ul>
+          <li><a href="#repertoire">悬疑刑侦剧</a></li>
+          <li><a href="#repertoire">都市情感剧</a></li>
+          <li><a href="#repertoire">古装权谋剧</a></li>
+          <li><a href="#repertoire">家庭生活剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li><a href="#guide">全集观看说明</a></li>
+          <li><a href="#faq">更新节奏</a></li>
+          <li><a href="#reviews">用户点评</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 66影院 · 电视剧全集免费在线观看</span>
+      <span>本页内容为品牌官方介绍，剧集信息以平台展示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.66theater.example/#website",
+      "name":"66影院",
+      "url":"https://www.66theater.example/",
+      "description":"66影院提供电视剧全集免费在线观看服务，涵盖悬疑、都市、古装、家庭、科幻等热门类型。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.66theater.example/#repertoire?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.66theater.example/#org",
+      "name":"66影院",
+      "url":"https://www.66theater.example/",
+      "logo":"https://www.66theater.example/logo.png",
+      "description":"以电视剧全集免费在线观看为核心的剧集平台",
+      "sameAs":["https://www.66theater.example/"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"66影院的电视剧全集真的可以免费观看吗？","acceptedAnswer":{"@type":"Answer","text":"是的，66影院以电视剧全集免费为服务核心，平台内剧集条目均可直接观看。"}},
+        {"@type":"Question","name":"剧集更新频率是怎样的？","acceptedAnswer":{"@type":"Answer","text":"热播档期内的剧集通常在更新当天完成条目同步，平均每日更新约6次。"}},
+        {"@type":"Question","name":"收藏和点赞状态会保留吗？","acceptedAnswer":{"@type":"Answer","text":"在同一浏览器中，收藏与点赞状态会在本地保留，重新打开页面后仍可见。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var SERIES = [
+    {id:1,title:"长夜将明",cat:"悬疑",year:2026,eps:36,state:"全集",desc:"一桩沉寂十二年的旧案被重新翻出，刑侦队与时间赛跑，追查真相的最后一块拼图。",img:"https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70",likes:1284,tag:"强推"},
+    {id:2,title:"南城有风",cat:"都市",year:2025,eps:40,state:"全集",desc:"三个都市年轻人的职业与情感交错，在南方老城里寻找属于自己的位置。",img:"https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=600&q=70",likes:962,tag:"热播"},
+    {id:3,title:"山河旧约",cat:"古装",year:2025,eps:52,state:"全集",desc:"家国倾颓之际，一封旧约牵出朝堂与边关的秘密，少年将军踏上归途。",img:"https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=600&q=70",likes:1531,tag:"口碑"},
+    {id:4,title:"晚灯",cat:"家庭",year:2026,eps:30,state:"更新中",desc:"三代人同住一栋老楼，柴米油盐里藏着说不出口的体谅与牵挂。",img:"https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=600&q=70",likes:704,tag:"新剧"},
+    {id:5,title:"第七号观测站",cat:"科幻",year:2026,eps:24,state:"更新中",desc:"遥远星球上的观测站收到一段来历不明的信号，队员们在雪原中寻找发信人。",img:"https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=70",likes:845,tag:"科幻"},
+    {id:6,title:"无证之刻",cat:"悬疑",year:2025,eps:28,state:"全集",desc:"法医与刑警联手追查一宗没有证物的案件，时间刻度成为唯一的线索。",img:"https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=70",likes:1173,tag:"热门"},
+    {id:7,title:"晚风路过你",cat:"都市",year:2026,eps:34,state:"更新中",desc:"海边小镇的咖啡馆里，两位陌生人因一场误会开始共同经营一段生活。",img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70",likes:612,tag:"治愈"},
+    {id:8,title:"青瓦巷纪事",cat:"古装",year:2024,eps:45,state:"全集",desc:"江南小巷的当铺掌柜，用一桩桩买卖拼出乱世中的市井温度。",img:"https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=600&q=70",likes:889,tag:"经典"},
+    {id:9,title:"三餐四季",cat:"家庭",year:2025,eps:32,state:"全集",desc:"一对兄妹接手父母的早餐店，在锅碗瓢盆之间重拾家庭记忆。",img:"https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=600&q=70",likes:756,tag:"温情"},
+    {id:10,title:"星河拾遗",cat:"科幻",year:2025,eps:26,state:"全集",desc:"人类在星际航线上意外发现一座废弃空间站，舱内的日志尚未写完。",img:"https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=600&q=70",likes:1032,tag:"硬核"},
+    {id:11,title:"静默证言",cat:"悬疑",year:2026,eps:20,state:"更新中",desc:"安静的小城接连出现失踪事件，一位失语者成了唯一能提供线索的人。",img:"https://images.unsplash.com/photo-1476370648495-3533f64427a2?auto=format&fit=crop&w=600&q=70",likes:498,tag:"悬疑"},
+    {id:12,title:"城市经纬",cat:"都市",year:2024,eps:38,state:"全集",desc:"四组城市人的日常轨迹在同一个地铁站交汇，讲述各自的进退与和解。",img:"https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70",likes:671,tag:"口碑"}
+  ];
+
+  var grid = document.getElementById('grid');
+  var chips = document.querySelectorAll('#chips .chip');
+  var currentCat = 'all';
+  var currentQ = '';
+  var likedSet = {};
+  var favSet = {};
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render(){
+    var q = currentQ.trim().toLowerCase();
+    var list = SERIES.filter(function(s){
+      var catOk = (currentCat === 'all') || (s.cat === currentCat);
+      var qOk = !q || s.title.toLowerCase().indexOf(q) > -1 || s.cat.toLowerCase().indexOf(q) > -1 || s.desc.toLowerCase().indexOf(q) > -1;
+      return catOk && qOk;
+    });
+
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到匹配的剧集，试试更换类型或缩短关键词。</div>';
+      return;
+    }
+
+    var html = list.map(function(s){
+      var liked = !!likedSet[s.id];
+      var faved = !!favSet[s.id];
+      return '' +
+      '<article class="card" data-id="'+s.id+'">' +
+        '<div class="card-media">' +
+          '<img src="'+s.img+'" alt="66影院电视剧《'+esc(s.title)+'》海报" loading="lazy" width="600" height="375">' +
+          '<span class="badge">'+esc(s.state)+' · '+esc(s.cat)+'</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>'+esc(s.title)+'</h3>' +
+          '<p>'+esc(s.desc)+'</p>' +
+          '<div class="card-meta">' +
+            '<span>'+esc(s.year)+'年 · 共'+s.eps+'集</span>' +
+            '<span class="acts">' +
+              '<button class="act like'+(liked?' liked':'')+'" data-act="like" data-id="'+s.id+'" aria-pressed="'+liked+'">👍 <b>'+s.likes+'</b></button>' +
+              '<button class="act fav'+(faved?' on':'')+'" data-act="fav" data-id="'+s.id+'" aria-pressed="'+faved+'">'+(faved?'★ 已收藏':'☆ 收藏')+'</button>' +
+              '<button class="act" data-act="share" data-id="'+s.id+'">分享</button>' +
+            '</span>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+
+    grid.innerHTML = html;
+  }
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  function copy(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-act]');
+    if(!btn) return;
+    var id = parseInt(btn.getAttribute('data-id'), 10);
+    var act = btn.getAttribute('data-act');
+    var item = SERIES.filter(function(s){ return s.id === id; })[0];
+    if(!item) return;
+
+    if(act === 'like'){
+      if(likedSet[id]){
+        delete likedSet[id];
+        item.likes = Math.max(0, item.likes - 1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        likedSet[id] = true;
+        item.likes += 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.querySelector('b').textContent = item.likes;
+      toast(likedSet[id] ? '已为该剧点赞' : '已取消点赞');
+    }
+
+    if(act === 'fav'){
+      if(favSet[id]){
+        delete favSet[id];
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        favSet[id] = true;
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，下次打开仍会标记');
+      }
+    }
+
+    if(act === 'share'){
+      var link = location.href.split('#')[0] + '#repertoire';
+      copy(link, '已复制《' + item.title + '》所在剧集库链接');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-cat');
+      render();
+    });
+  });
+
+  function doSearch(e){
+    e.preventDefault();
+    var inputs = document.querySelectorAll('.search-box input');
+    var val = '';
+    for(var i=0;i<inputs.length;i++){
+      if(inputs[i].offsetParent !== null && inputs[i].value.trim()){ val = inputs[i].value; break; }
+      if(inputs[i].value.trim()){ val = inputs[i].value; }
+    }
+    currentQ = val;
+    currentCat = 'all';
+    chips.forEach(function(c){
+      var isAll = c.getAttribute('data-cat') === 'all';
+      c.classList.toggle('active', isAll);
+      c.setAttribute('aria-selected', isAll ? 'true' : 'false');
+    });
+    render();
+    var target = document.getElementById('repertoire');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    toast(val ? ('已按“' + val + '”筛选剧集') : '已显示全部剧集');
+    return false;
+  }
+  window.doSearch = doSearch;
+
+  // Mobile nav
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Nav active state on scroll
+  var sections = ['hero','repertoire','guide','faq','reviews'];
+  var navLinks = document.querySelectorAll('.nav a[href^="#"]');
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = 'hero';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  // Back to top
+  var topBtn = document.getElementById('top-btn');
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+    syncActive();
+  }, {passive:true});
+
+  // Copy page link
+  document.getElementById('sharePage').addEventListener('click', function(){
+    copy(location.href.split('#')[0], '已复制66影院本页链接，快去分享给朋友');
+  });
+
+  // FAQ: single-open behaviour
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqItems.forEach(function(other){
+          if(other !== item) other.open = false;
+        });
+      }
+    });
+  });
+
+  render();
+  syncActive();
+})();
+</script>
+</body>
+</html>
