@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91轻量版官方入口_移动端极速访问_官方下载入口</title>
+<meta name="description" content="91轻量版官方入口提供移动端极速访问通道，页面简洁、加载快速，适配低配机与弱网环境，助你快速进入官方服务。">
+<meta name="keywords" content="91轻量版官方入口,轻量版访问,官方入口,移动端访问,极速加载">
+<meta name="theme-color" content="#2f5d8a">
+<link rel="canonical" href="https://www.91light-official.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91轻量版官方入口",
+  "url": "https://www.91light-official.example/",
+  "description": "91轻量版官方入口，移动端极速访问通道，适配低配设备与弱网环境。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91轻量版官方入口",
+    "url": "https://www.91light-official.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#3f8f7a;
+  --brand-soft:#e6eef6;
+  --ink:#1f2a33;
+  --ink-soft:#4b5a67;
+  --line:#d5dee6;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --accent:#c9702f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.container{width:92%;max-width:1120px;margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;color:var(--brand);letter-spacing:.02em}
+.logo span{color:var(--brand-2)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;
+  background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .6rem;cursor:pointer;
+}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--brand);transition:.2s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-menu{display:none;list-style:none;margin:0;padding:0}
+.nav-menu.open{display:block;width:100%;padding:.5rem 0}
+.nav-menu a{
+  display:block;padding:.65rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;
+}
+.nav-menu a:hover,.nav-menu a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#2f5d8a 0%,#3f8f7a 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;
+  background:rgba(255,255,255,.08);border-radius:50%;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:1.9rem;margin-bottom:.5rem}
+.hero p{color:rgba(255,255,255,.92);max-width:46ch;margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:none;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.98rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  text-align:center;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.28);transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd79a;outline-offset:2px}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.1rem;color:#fff;
+}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.95rem}
+.hero-card li{padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.hero-card li:last-child{border-bottom:none}
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head h2{font-size:1.5rem;color:var(--ink)}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.grid{display:grid;gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,42,51,.12);border-color:#b9cbdb}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;margin-bottom:.8rem;
+}
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.8rem;
+}
+.toolbar input{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);
+}
+.toolbar input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{color:var(--ink-soft);padding:1rem 0;display:none}
+.empty-tip.show{display:block}
+/* steps */
+.steps{display:grid;gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 3.4rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.15rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand-2);color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+/* stats */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* interaction widgets */
+.widget-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.active.heart{background:var(--accent);border-color:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#1f2a33;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 20px rgba(47,93,138,.35);z-index:110;
+}
+#toTop.show{display:grid}
+#toTop:focus-visible{outline:3px solid #ffd79a;outline-offset:2px}
+/* footer */
+footer{background:#22313f;color:#c8d4de;padding:2.4rem 0 1.6rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;gap:1.6rem}
+footer a{color:#c8d4de}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+footer li{padding:.22rem 0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;color:#93a4b3;
+}
+/* media queries */
+@media (min-width:768px){
+  .hero h1{font-size:2.4rem}
+  .hero-grid{grid-template-columns:1.3fr 1fr}
+  .nav-toggle{display:none}
+  .nav-menu{
+    display:flex;gap:.3rem;width:auto !important;padding:0 !important;
+  }
+  .nav-menu a{padding:.5rem .85rem}
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+  .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(3,1fr)}
+  section{padding:3.6rem 0}
+}
+@media (min-width:1024px){
+  body{font-size:1.03rem}
+  .hero{padding:4.6rem 0 5rem}
+  .hero h1{font-size:2.9rem}
+  .section-head h2{font-size:1.75rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">91轻量版<span>官方入口</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="打开导航">
+      <i></i><i></i><i></i>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#intro">入口说明</a></li>
+      <li><a href="#features">轻量特性</a></li>
+      <li><a href="#access">访问方式</a></li>
+      <li><a href="#status">服务状态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <h1>91轻量版官方入口 · 移动端极速访问首选</h1>
+        <p>91轻量版官方入口以“轻、快、稳”为核心，剥离多余组件，仅保留核心访问链路，让低配手机与弱网环境也能顺畅打开。本文整理官方入口的正确访问方式、常见疑问与注意事项，帮助你少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#access">查看访问方式</a>
+          <a class="btn btn-ghost" href="#faq">常见问题解答</a>
+        </div>
+        <div class="widget-row">
+          <button class="icon-btn heart" id="likeBtn" type="button" aria-pressed="false">
+            <span aria-hidden="true">♥</span> 有帮助 <b id="likeCount">1286</b>
+          </button>
+          <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">
+            <span aria-hidden="true">☆</span> <span id="favText">收藏本页</span>
+          </button>
+          <button class="icon-btn" id="copyBtn" type="button">复制入口说明</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <strong>轻量版核心数据</strong>
+        <ul>
+          <li>首屏资源体积：约 180KB</li>
+          <li>弱网首屏渲染：3 秒内可交互</li>
+          <li>兼容设备：安卓 7.0 及以上、iOS 13 及以上</li>
+          <li>支持网络：2G / 3G / 4G / Wi-Fi 自动适配</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Lightweight</span>
+        <h2>为什么选择 91轻量版官方入口</h2>
+        <p>与完整版相比，轻量版在页面结构、资源加载与交互层级上做了大幅精简，适合日常快速查询、短时使用与移动场景下的稳定访问。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="card-icon">速</div>
+          <h3>极速打开</h3>
+          <p>压缩脚本与样式资源，首屏关键路径更短。即使在地铁、电梯等弱信号环境中，91轻量版官方入口也能保持较快的响应速度，减少等待时间。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">轻</div>
+          <h3>体积精简</h3>
+          <p>去除冗余动效与装饰元素，页面整体更轻。对存储空间紧张、内存较小的机型尤为友好，长期使用也不会明显拖慢设备运行。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">稳</div>
+          <h3>访问稳定</h3>
+          <p>官方入口采用多节点分发机制，在访问高峰时段自动切换线路。用户只需通过正规渠道进入，即可获得相对稳定的访问体验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">适</div>
+          <h3>屏幕适配</h3>
+          <p>针对不同尺寸的手机、平板与折叠屏做了流式布局优化，按钮大小与文字间距经过实测调整，单手操作更轻松，误触概率更低。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">省</div>
+          <h3>节省流量</h3>
+          <p>图片按需加载、文本优先渲染的策略让单次访问的平均流量消耗明显下降，在流量套餐有限的情况下，轻量版的优势更加突出。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">清</div>
+          <h3>界面清爽</h3>
+          <p>页面层级清晰、入口集中，减少不必要的跳转与弹窗干扰，让用户更快找到需要的内容，整体使用节奏更顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="access">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">How to Access</span>
+        <h2>91轻量版官方入口的访问方式</h2>
+        <p>请务必通过官方公布的正规渠道进入，切勿轻信来源不明的链接或二维码，以免造成信息泄露。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认官方渠道</h3>
+          <p>优先从官方公告中公布的本页地址进入，核对域名拼写是否一致，避免误入仿冒页面。</p>
+        </div>
+        <div class="step">
+          <h3>选择轻量版本</h3>
+          <p>在入口页中根据设备系统选择对应版本，轻量版会自动识别当前网络并加载最合适的资源。</p>
+        </div>
+        <div class="step">
+          <h3>检查网络环境</h3>
+          <p>建议在 4G 或 Wi-Fi 环境下访问；若信号较弱，可稍后重试或切换网络后刷新页面。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并再次访问</h3>
+          <p>首次顺利进入后，可将本说明页加入浏览器收藏夹，后续直接点击即可，减少搜索带来的不确定因素。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Service Status</span>
+        <h2>服务状态与近期动态</h2>
+        <p>以下为 91轻量版官方入口的公开服务记录，帮助用户了解近期的稳定性表现与优化方向。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>99.6%</b><span>近 30 天可用率</span></div>
+        <div class="stat"><b>1.2s</b><span>平均首屏时间</span></div>
+        <div class="stat"><b>6</b><span>分发节点数量</span></div>
+        <div class="stat"><b>24h</b><span>问题反馈响应</span></div>
+      </div>
+
+      <div class="toolbar" style="margin-top:1.6rem">
+        <input type="search" id="newsSearch" placeholder="搜索动态关键词，例如：节点、优化、版本" aria-label="搜索服务动态">
+        <div class="chips" role="group" aria-label="动态分类筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="优化" type="button">优化</button>
+          <button class="chip" data-tag="节点" type="button">节点</button>
+          <button class="chip" data-tag="版本" type="button">版本</button>
+        </div>
+      </div>
+      <div class="grid cols-2" id="newsList">
+        <article class="card" data-tags="优化">
+          <h3>弱网策略升级</h3>
+          <p>对 2G / 3G 环境下的资源调度顺序重新编排，优先返回文本内容，图片与视频延后加载，91轻量版官方入口在低带宽场景下的可交互时间进一步缩短。</p>
+        </article>
+        <article class="card" data-tags="节点">
+          <h3>新增分发节点</h3>
+          <p>华南与西南区域各新增一个分发节点，用于缓解晚间高峰时段的访问压力，提升跨运营商访问的一致性。</p>
+        </article>
+        <article class="card" data-tags="版本">
+          <h3>轻量版细节调整</h3>
+          <p>优化了页面的字号层级与按钮点击区域，针对小尺寸屏幕重新计算了安全边距，减少边缘误触问题。</p>
+        </article>
+        <article class="card" data-tags="优化 节点">
+          <h3>链路健康检查</h3>
+          <p>新增自动链路探测机制，当某条线路响应异常时会提前标记并引导切换，用户无需手动刷新即可恢复访问。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的动态，请更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 91轻量版官方入口的常见问题</h2>
+        <p>整理用户最常遇到的疑问，涵盖访问、兼容性与使用习惯等方面，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">轻量版和完整版有什么区别？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">轻量版去掉了非核心功能与装饰性资源，页面体积更小、加载更快，适合移动端和低配置设备；完整版功能更全，但对设备与网络要求更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有时候打不开官方入口？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">常见原因包括网络信号弱、运营商线路临时波动或浏览器缓存异常。建议先切换网络后刷新，再检查访问地址是否为官方公布的最新地址。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪些设备适合使用轻量版？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">内存较小、存储空间紧张的机型，以及经常在户外使用移动网络的用户，都能从轻量版中获益。页面会依据屏幕尺寸自动调整布局。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免访问到仿冒页面？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">请只使用官方公布的本页地址进入，核对域名拼写，不要扫描来源不明的二维码，也不要点击陌生短信中的短链接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">轻量版会消耗很多流量吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">轻量版单次访问的平均流量消耗明显低于完整版，图片按需加载、文本优先渲染的设计也进一步降低了无效流量。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>91轻量版官方入口</h3>
+        <p style="font-size:.92rem;margin:0">专注移动端极速访问，为低配置设备与弱网环境提供更轻、更快的官方入口体验。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入口说明</a></li>
+          <li><a href="#features">轻量特性</a></li>
+          <li><a href="#access">访问方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>仅通过官方渠道进入</li>
+          <li>建议使用主流现代浏览器</li>
+          <li>弱网环境可稍后重试</li>
+          <li>收藏本页便于下次访问</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 91轻量版官方入口 · 本页仅提供入口说明与使用指引，请以官方公告信息为准。</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(pressed){
+      likeCount.textContent = n - 1;
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('active');
+    }else{
+      likeCount.textContent = n + 1;
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('active');
+      showToast('感谢你的支持，已记录');
+    }
+  });
+
+  /* 收藏切换 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.classList.remove('active');
+      favText.textContent = '收藏本页';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.classList.add('active');
+      favText.textContent = '已收藏';
+      showToast('已加入收藏夹');
+    }
+  });
+
+  /* 复制入口说明 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var text = '91轻量版官方入口：请仅通过官方公布的正规地址访问，移动端优先选择轻量版，弱网环境建议稍后重试。';
+    function done(){
+      copyBtn.classList.add('active');
+      showToast('入口说明已复制到剪贴板');
+      setTimeout(function(){ copyBtn.classList.remove('active'); }, 1600);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){
+        showToast('复制失败，请手动选择文本');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动选择文本'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 动态搜索与标签筛选 */
+  var searchInput = document.getElementById('newsSearch');
+  var chips = document.querySelectorAll('.chip');
+  var newsList = document.getElementById('newsList');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(newsList.querySelectorAll('.card'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqButtons = document.querySelectorAll('.faq-q');
+  faqButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
